@@ -1,0 +1,89 @@
+body {
+  background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid #ff0000; /* Racing red */
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #fff;
+}
+
+.card-title {
+  color: #ff0000; /* Racing red */
+}
+
+.btn-primary {
+  background-color: #ff0000;
+  border-color: #ff0000;
+}
+
+.btn-primary:hover {
+  background-color: #cc0000;
+  border-color: #cc0000;
+}
+
+.btn-danger {
+  background-color: #333;
+  border-color: #ff0000;
+  color: #ff0000;
+}
+
+.btn-danger:hover {
+  background-color: #ff0000;
+  color: #fff;
+}
+
+/* Racing stripes effect for header */
+.header-stripes {
+  height: 10px;
+  background: repeating-linear-gradient(
+    45deg,
+    #ff0000,
+    #ff0000 20px,
+    #000 20px,
+    #000 40px
+  );
+}
+
+/* Futuristic font for headers */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Add some carbon fiber texture to the form background */
+.container.py-5 {
+  background-image: 
+    radial-gradient(circle at 1px 1px, #333 1px, transparent 0),
+    radial-gradient(circle at 1px 1px, #222 1px, transparent 0);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.signature-pad {
+  border: 1px solid #ccc;
+  height: 150px;
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%23000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>'), auto;
+}
